@@ -1,6 +1,11 @@
 {
   "alumni": [
     {
+      "date": "2027.02",
+      "name": "김현서",
+      "next": "한국화학연구원 "
+    },
+    {
       "date": "2026.02",
       "name": "이태현",
       "next": "서강대학교 박사 과정"
@@ -44,11 +49,6 @@
       "date": "2024.08",
       "name": "최인혁",
       "next": "녹십자"
-    },
-    {
-      "date": "2027.02",
-      "name": "김현서",
-      "next": "한국화학연구원 "
     }
   ],
   "gallery": [
@@ -773,7 +773,7 @@
         "positionY": 50,
         "zoom": 1.1
       },
-      "research": "Aqueous Zinc Anode\n• Hydrophilic Polymer Coating",
+      "research": "Aqueous Zinc Anode                                                                                                                                                                                                     •Hydrophilic Polymer Coating",
       "role": "Undergraduate "
     },
     {
