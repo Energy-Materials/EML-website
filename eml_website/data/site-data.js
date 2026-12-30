@@ -773,7 +773,7 @@ window.EML_DATA = {
         "positionY": 50,
         "zoom": 1.1
       },
-      "research": "Aqueous Zinc Anode  ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ- Hydrophilic Polymer Coating",
+      "research": "Aqueous Zinc Battery  ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ- Hydrophilic Polymer Coating",
       "role": "Undergraduate "
     },
     {
@@ -799,7 +799,7 @@ window.EML_DATA = {
         "positionY": 50,
         "zoom": 1.15
       },
-      "research": "Anode Laser Patterning and Coating",
+      "research": "Aqueous Zinc Battery  ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ- Laser Patterning and Coating",
       "role": "Undergraduate "
     },
     {
