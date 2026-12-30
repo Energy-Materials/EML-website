@@ -773,7 +773,7 @@ window.EML_DATA = {
         "positionY": 50,
         "zoom": 1.1
       },
-      "research": "Aqueous Zinc Anode - Hydrophilic Polymer Coating",
+      "research": "Aqueous Zinc Anode\n• Hydrophilic Polymer Coating",
       "role": "Undergraduate "
     },
     {
