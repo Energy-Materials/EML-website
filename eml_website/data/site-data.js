@@ -786,7 +786,7 @@ window.EML_DATA = {
         "positionY": 50,
         "zoom": 1
       },
-      "research": "Research interest",
+      "research": "Aqueous Sulfur Cathodesㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ- Laser Patterning and Coating ",
       "role": "Undergraduate "
     },
     {
