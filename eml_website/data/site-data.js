@@ -807,7 +807,7 @@ window.EML_DATA = {
         "positionY": 50,
         "zoom": 1.15
       },
-      "research": "Research interest",
+      "research": "Anode Laser Patterning and Coating",
       "role": "Undergraduate "
     },
     {
